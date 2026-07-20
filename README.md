@@ -4,7 +4,7 @@ Welcome to my cybersecurity portfolio.
 
 After more than 20 years in healthcare administration, I made the decision to pursue a long-standing passion for cybersecurity.
 
-My interest in cybersecurity began several years ago through formal training at Intellectual Point, where I completed intensive coursework covering CompTIA Security+, Certified Ethical Hacker (CEH), and Splunk while working in Linux, Windows, and virtual lab environments. Although life took my career in a different direction for a time, that experience confirmed that cybersecurity was where I ultimately wanted to be.
+My long-standing interest in cybersecurity became more focused in 2022 through formal training at Intellectual Point, where I completed intensive coursework covering CompTIA Security+, Certified Ethical Hacker, Splunk, Linux, Windows, and virtual lab environments. Although life took my career in a different direction for a time, that experience confirmed that cybersecurity was where I ultimately wanted to be.
 
 Today, I'm returning with a clearer plan, renewed purpose, and a commitment to building practical cybersecurity skills through hands-on experience.
 
