@@ -47,22 +47,34 @@ Every repository in this portfolio represents hands-on work that I can confident
 
 ### Operating Systems
 - Windows
-- Linux (Foundational)
-- Virtual Machine Environments
+- Linux fundamentals
+- Virtual machine environments
 
 ### Networking
-- TCP/IP Fundamentals
-- OSI Model
+- TCP/IP fundamentals
+- OSI model
 - DNS
 - DHCP
 
-### Programming & Scripting
+### Programming and Scripting
 - Python
-- Git & GitHub
+- Git and GitHub
 
-### Virtualization
-- VMware
-- VirtualBox
+### Security Foundations
+- SIEM concepts
+- Security monitoring
+- Ethical hacking fundamentals
+- Vulnerability management concepts
+- Incident-response concepts
+
+### AI and Emerging Technology
+- Generative AI fundamentals
+- Prompt engineering
+- AI agents
+- Retrieval-Augmented Generation
+- Responsible AI and AI risk awareness
+- IBM Granite
+- IBM watsonx.ai
 
 ---
 
