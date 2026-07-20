@@ -14,6 +14,14 @@ This GitHub is where I document that journey—not just the projects I complete,
 
 ---
 
+# 🚀 Featured Cybersecurity Journey
+
+My primary portfolio repository documents my cybersecurity career transition, IBM SkillsBuild credentials, technical learning, project roadmap, and hands-on development.
+
+[Explore my Cybersecurity Journey Repository](https://github.com/sacerdos333/cybersecurity-journey)
+
+---
+
 # 🎯 Current Mission
 
 I'm preparing for a career in defensive cybersecurity through structured training, hands-on labs, and real-world projects.
