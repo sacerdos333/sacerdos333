@@ -90,6 +90,21 @@ Every repository in this portfolio represents hands-on work that I can confident
 - PowerShell
 ---
 
+# 🤖 AI and Emerging Technology Training
+
+I am expanding my cybersecurity knowledge through IBM SkillsBuild training in generative AI, AI agents, prompt engineering, responsible AI, and Retrieval-Augmented Generation.
+
+This training supports my interest in cybersecurity automation, analyst workflows, knowledge retrieval, AI risk management, and the secure use of emerging technologies.
+
+### Verified IBM SkillsBuild Credentials
+
+- Getting Started with Generative AI
+- Building an AI Agent
+- Make Agentic AI Work for You
+- Retrieval-Augmented Generation for Enhanced AI Outputs
+
+[View my IBM SkillsBuild learning records](https://github.com/sacerdos333/cybersecurity-journey/tree/main/credentials/ibm-skillsbuild)
+
 # 📂 Mission Tracker
 
 | Mission | Status |
