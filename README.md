@@ -105,13 +105,13 @@ This training supports my interest in cybersecurity automation, analyst workflow
 
 [View my IBM SkillsBuild learning records](https://github.com/sacerdos333/cybersecurity-journey/tree/main/credentials/ibm-skillsbuild)
 
-# 📂 Mission Tracker
+## Mission Tracker
 
 | Mission | Status |
 |----------|--------|
 | Mission 001 – Professional GitHub Makeover | ✅ Complete |
 | Mission 002 – GitHub Profile README | ✅ Complete |
-| Mission 003 – Portfolio Structure | ⏳ Planned |
+| Mission 003 – Portfolio Structure | 🚧 In Progress |
 | Mission 004 – Home Cyber Lab | ⏳ Planned |
 | Mission 005 – TryHackMe Portfolio | ⏳ Planned |
 | Mission 006 – Python Security Tools | ⏳ Planned |
