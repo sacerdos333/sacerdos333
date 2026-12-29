@@ -1,120 +1,69 @@
-## Air Force Veteran | Aspiring Cybersecurity Analyst | Lifelong Learner
+# Brian Baumgartl
+
+**Air Force Veteran | Aspiring Cybersecurity Analyst | CompTIA CySA+ & Security+**
 
 Welcome to my cybersecurity portfolio.
 
-After more than 20 years in healthcare administration, I made the decision to pursue a long-standing passion for cybersecurity.
+After more than 20 years in healthcare administration, I chose to pursue a long-standing passion for cybersecurity. My interest became more focused in 2022 through formal training at Intellectual Point, where I completed intensive coursework in CompTIA Security+, Certified Ethical Hacker, Splunk, Linux, Windows, and virtual lab environments.
 
-My long-standing interest in cybersecurity became more focused in 2022 through formal training at Intellectual Point, where I completed intensive coursework covering CompTIA Security+, Certified Ethical Hacker, Splunk, Linux, Windows, and virtual lab environments. Although life took my career in a different direction for a time, that experience confirmed that cybersecurity was where I ultimately wanted to be.
-
-Today, I'm returning with a clearer plan, renewed purpose, and a commitment to building practical cybersecurity skills through hands-on experience.
-
-This GitHub is where I document that journey—not just the projects I complete, but the knowledge I gain, the challenges I overcome, and the growth that comes from building practical cybersecurity skills one project at a time.
+Today, I am building on that foundation through hands-on labs, structured certification study, and portfolio projects that demonstrate how I investigate, document, and communicate technical work.
 
 > **Learn intentionally. Build consistently. Document everything.**
 
 ---
 
-# 🚀 Featured Cybersecurity Journey
+## Certifications and Current Focus
 
-My primary portfolio repository documents my cybersecurity career transition, IBM SkillsBuild credentials, technical learning, project roadmap, and hands-on development.
+- ✅ **CompTIA CySA+ (CS0-003)** — passed November 2026
+- ✅ **CompTIA Security+ (SY0-701)** — passed December 2026
+- 🎯 **CompTIA Network+ (N10-009)** — current certification focus
+
+My immediate goal is to continue building practical defensive-security and networking depth while strengthening my GitHub portfolio, résumé, and interview readiness.
+
+---
+
+## Featured Repository
+
+My primary portfolio repository documents my cybersecurity career transition, technical learning, IBM SkillsBuild credentials, project roadmap, and hands-on development.
 
 [Explore my Cybersecurity Journey Repository](https://github.com/sacerdos333/cybersecurity-journey)
 
 ---
 
-# 🎯 Current Mission
+## Portfolio Focus Areas
 
-I'm preparing for a career in defensive cybersecurity through structured training, hands-on labs, and real-world projects.
+I am building and documenting practical work in:
 
-Current roadmap:
+- Home SOC and security monitoring
+- Active Directory and Windows Server administration
+- Vulnerability management and remediation
+- Incident response and log analysis
+- Network and Wireshark packet analysis
+- PowerShell and Python security automation
+- Ethical-hacking methodology and defensive validation
 
-- 🎯 CompTIA Network+
-- 🎯 CompTIA Security+
-- 🎯 CompTIA CySA+
-
----
-
-# 🛡️ Current Portfolio Projects
-
-- Home SOC Lab
-- Active Directory Lab
-- TryHackMe Write-ups
-- Python Security Tools
-- Wireshark Packet Analysis
-- Vulnerability Management
-- Incident Response
-- PowerShell Automation
-
-Every repository in this portfolio represents hands-on work that I can confidently discuss in a technical interview.
+Every project is intended to represent work I can explain clearly in a technical interview: the goal, environment, evidence, findings, decisions, and lessons learned.
 
 ---
 
-# 💻 Technical Focus
+## Technical Foundation
 
-## Current Skills
-
-### Operating Systems
-- Windows
-- Linux fundamentals
-- Virtual machine environments
-
-### Networking
-- TCP/IP fundamentals
-- OSI model
-- DNS
-- DHCP
-
-### Programming and Scripting
-- Python
-- Git and GitHub
-
-### Security Foundations
-- SIEM concepts
-- Security monitoring
-- Ethical hacking fundamentals
-- Vulnerability management concepts
-- Incident-response concepts
-
-### AI and Emerging Technology
-- Generative AI fundamentals
-- Prompt engineering
-- AI agents
-- Retrieval-Augmented Generation
-- Responsible AI and AI risk awareness
-- IBM Granite
-- IBM watsonx.ai
+| Area | Skills and tools |
+| --- | --- |
+| Operating systems | Windows, Linux fundamentals, Windows Server, virtual lab environments |
+| Networking | TCP/IP, OSI model, DNS, DHCP, routing and switching fundamentals, network security |
+| Security operations | SIEM concepts, monitoring, threat detection, log analysis, incident response |
+| Vulnerability management | Vulnerability assessment concepts, remediation workflow, Nmap |
+| Scripting and automation | PowerShell, Python, Git, GitHub |
+| Security tools | Wireshark, Nmap, SIEM platforms |
 
 ---
 
-## Currently Learning & Expanding
+## AI and Emerging Technology Training
 
-### Operating Systems
-- Windows Server
-- Active Directory
+I am also expanding my cybersecurity knowledge through IBM SkillsBuild training in generative AI, AI agents, prompt engineering, responsible AI, and retrieval-augmented generation.
 
-### Networking
-- Routing & Switching
-- Network Security
-
-### Security
-- SIEM Fundamentals
-- Threat Detection
-- Vulnerability Management
-- Security Monitoring
-- Incident Response
-- Ethical Hacking Methodologies
-
-### Security Tools
-- Wireshark
-- Nmap
-- PowerShell
----
-
-# 🤖 AI and Emerging Technology Training
-
-I am expanding my cybersecurity knowledge through IBM SkillsBuild training in generative AI, AI agents, prompt engineering, responsible AI, and Retrieval-Augmented Generation.
-
-This training supports my interest in cybersecurity automation, analyst workflows, knowledge retrieval, AI risk management, and the secure use of emerging technologies.
+This work supports my interest in cybersecurity automation, analyst workflows, knowledge retrieval, AI risk management, and the secure use of emerging technologies.
 
 ### Verified IBM SkillsBuild Credentials
 
@@ -125,37 +74,30 @@ This training supports my interest in cybersecurity automation, analyst workflow
 
 [View my IBM SkillsBuild learning records](https://github.com/sacerdos333/cybersecurity-journey/tree/main/credentials/ibm-skillsbuild)
 
-## Cybersecurity Mission Roadmap
+---
+
+## Career Portfolio Roadmap
 
 | Mission | Status |
-|----------|--------|
-| Mission 001 – Professional GitHub Makeover | ✅ Complete |
-| Mission 002 – GitHub Profile README | ✅ Complete |
-| Mission 003 – Portfolio Structure | 🚧 In Progress |
-| Mission 004 – Home Cyber Lab | 🚧 In Progress |
-| Mission 005 – TryHackMe Portfolio | ⏳ Planned |
-| Mission 006 – Python Security Tools | ⏳ Planned |
-| Mission 007 – Active Directory Lab | ⏳ Planned |
-| Mission 008 – Home SOC | ⏳ Planned |
+| --- | --- |
+| Professional GitHub makeover | ✅ Complete |
+| Profile README | ✅ Complete |
+| Portfolio structure and project documentation | 🚧 In progress |
+| Home cyber lab | 🚧 In progress |
+| Active Directory lab | 🚧 In progress |
+| SOC and SIEM portfolio work | 🚧 In progress |
+| Network+ preparation | 🎯 Current focus |
+| Python security tools and additional write-ups | ⏳ Planned |
 
 ---
 
-# 🤝 Connect With Me
+## Connect
 
-💼 LinkedIn
+- [LinkedIn](https://www.linkedin.com/in/brian-baumgartl-him)
+- brian.baumgartl.cyber@gmail.com
 
-[Brian Baumgartl](https://www.linkedin.com/in/brian-baumgartl-him)
+## Why This Portfolio Exists
 
-📧 Email
+I believe technical skill is best demonstrated through action, clear documentation, and the ability to explain the reasoning behind a decision.
 
-brian.baumgartl.cyber@gmail.com
-
-# Why This Portfolio Exists
-
-I believe technical skills are best demonstrated through action.
-
-This GitHub is my commitment to continuous learning, thoughtful documentation, and building the practical experience required to become a trusted cybersecurity professional.
-
-Thank you for taking the time to visit my portfolio.
-
-This journey began in 2022 with my first formal cybersecurity training. Today, I'm building on that foundation with renewed purpose, hands-on experience, and a commitment to continuous learning. The destination hasn't changed—only the preparation has.
+This GitHub records a deliberate career transition: continuing to learn, building practical evidence of my skills, and preparing to contribute as a trusted cybersecurity professional.
