@@ -14,8 +14,8 @@ Today, I am building on that foundation through hands-on labs, structured certif
 
 ## Certifications and Current Focus
 
-- ✅ **CompTIA CySA+ (CS0-003)** — passed November 2026
-- ✅ **CompTIA Security+ (SY0-701)** — passed December 2026
+- ✅ **CompTIA CySA+ (CS0-003)** — active certification
+- ✅ **CompTIA Security+ (SY0-701)** — active certification
 - 🎯 **CompTIA Network+ (N10-009)** — current certification focus
 
 My immediate goal is to continue building practical defensive-security and networking depth while strengthening my GitHub portfolio, résumé, and interview readiness.
